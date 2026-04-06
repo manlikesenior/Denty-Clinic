@@ -1,0 +1,7 @@
+{
+  "name": "Denty Clinic",
+  "description": "A botanical-inspired boutique dental clinic in Nairobi blending clinical excellence with a soul-soothing environment.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
